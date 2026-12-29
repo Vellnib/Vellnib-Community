@@ -1,0 +1,32 @@
+@media screen {
+  /* Keep the cover and launch buttons in place when the home tab is the last one. */
+  #startPage {
+    --start-offset: clamp(60px, 8vh, 96px);
+    scrollbar-gutter: stable both-edges;
+    overflow-anchor: none;
+  }
+  #startPage .startContent {
+    margin-top: var(--start-offset);
+  }
+  #tabLine:not([hidden]) ~ #startPage .startContent {
+    margin-top: calc(var(--start-offset) - var(--tab-height));
+  }
+  #homeNotes small {
+    max-width: 44%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex: none;
+  }
+  #homeNotes button span {
+    min-width: 0;
+  }
+  #homeNotes button {
+    min-width: 0;
+  }
+  @media (max-width: 1030px) {
+    .menuEnd button:first-child kbd {
+      display: none;
+    }
+  }
+}

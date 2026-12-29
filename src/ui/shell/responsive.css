@@ -1,0 +1,149 @@
+@media screen {
+  #prefs,
+  .caption,
+  dialog {
+    border-radius: 14px;
+  }
+  dialog::backdrop {
+    background: #10292447;
+    backdrop-filter: blur(3px);
+  }
+  @media (max-width: 940px) {
+    #signature {
+      width: auto;
+      flex: none;
+      padding: 0 10px;
+    }
+    .menuEnd button:first-child span,
+    .menuEnd kbd,
+    #signature small,
+    #syncLabel,
+    #docLine button[data-do='exportCenter'] span {
+      display: none;
+    }
+    #templates button {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      padding: 10px;
+    }
+    #templates small {
+      display: none;
+    }
+    #ribbon {
+      justify-content: flex-start;
+      overflow-x: auto;
+    }
+    #ribbon em {
+      margin: 0 3px;
+    }
+    header > div > button {
+      padding: 0 6px;
+    }
+    .cover > div {
+      background: linear-gradient(90deg, #e1efe7 0%, #e1efe7b0 50%, transparent 85%);
+    }
+  }
+  @media (max-width: 720px) {
+    .menuEnd button:first-child,
+    #signature img,
+    #docLine [data-do='save'] {
+      display: none;
+    }
+    #docLine {
+      padding: 0 6px;
+    }
+    #templates {
+      gap: 6px;
+    }
+    #viewSwitch svg {
+      display: none;
+    }
+    #templates strong {
+      font-size: 12px;
+    }
+    #viewSwitch button {
+      padding: 0 6px;
+    }
+    header > div > button {
+      padding: 0 5px;
+    }
+  }
+}
+@media screen {
+  #signature {
+    height: 100%;
+    border-radius: 0;
+    font-weight: 650;
+    min-width: 145px;
+  }
+  #signature:hover {
+    background: var(--rail);
+  }
+  #external {
+    top: 56px;
+  }
+  #docLine button[data-do='exportCenter'] span {
+    white-space: nowrap;
+  }
+  .focus #ribbon #focusTool {
+    outline: 1px solid var(--accent);
+  }
+  @media (min-width: 820px) {
+    #syncLabel,
+    #docLine button[data-do='exportCenter'] span {
+      display: inline;
+    }
+  }
+  @media (max-width: 940px) {
+    #signature {
+      min-width: 0;
+    }
+  }
+  @media (max-width: 720px) {
+    #signature {
+      padding: 0 5px;
+    }
+    #menuLine {
+      gap: 3px;
+    }
+    #startPage .startContent {
+      width: 94%;
+    }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    #templates button {
+      transition:
+        transform 0.16s ease-out,
+        background-color 0.15s;
+    }
+    #templates button:hover {
+      transform: translateY(-2px);
+    }
+  }
+}
+@media screen {
+  #vault,
+  #infoSheet {
+    padding: 0;
+    border-radius: 14px;
+  }
+  #ribbon {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  #ribbon button {
+    flex: none;
+  }
+  #edit .vditor-reset table:has(tr > :nth-child(8)) :is(th, td) {
+    min-width: 7em;
+  }
+  #menuLine #signature {
+    max-width: min(43vw, 420px);
+  }
+  @media (min-width: 941px) {
+    #signature {
+      min-width: 197px;
+    }
+  }
+}

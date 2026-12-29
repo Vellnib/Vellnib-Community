@@ -1,0 +1,119 @@
+@media screen {
+  #prefs #storage .diskHeading,
+  #storage .diskName,
+  #storage .diskPath,
+  #storageInfo,
+  .cacheTools {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  #prefs #storage h3 {
+    margin: 0;
+  }
+  #storage .diskHeading {
+    justify-content: space-between;
+  }
+  #storage button {
+    flex: none;
+    gap: 5px;
+    font-size: 12px;
+    white-space: nowrap;
+    padding: 4px 8px;
+    color: var(--accent);
+    font-weight: 500;
+    border-radius: 6px;
+    min-height: 26px;
+  }
+  #storage button svg {
+    width: 14px;
+    height: 14px;
+  }
+  #storage button:hover {
+    background: var(--wash);
+  }
+  #prefs #storage p {
+    margin: 0;
+    line-height: 1.55;
+    color: var(--soft);
+    font-size: 12px;
+  }
+  #prefs #storage #storageInfo {
+    justify-content: space-between;
+    margin: 8px 0 2px;
+    padding: 6px 10px;
+    border-radius: 7px;
+    background: var(--rail);
+    color: var(--ink);
+  }
+  #storageInfo,
+  #prefsFeedback {
+    overflow-wrap: anywhere;
+  }
+  #storage .storageRow {
+    border-bottom: 1px solid var(--line);
+    padding: 9px 0;
+  }
+  #storage .diskName {
+    min-height: 24px;
+    font-size: 13px;
+  }
+  #storage .diskName small {
+    font-size: 11px;
+    padding: 2px 6px;
+    background: var(--rail);
+    border-radius: 5px;
+    color: var(--soft);
+  }
+  #storage .moving .diskName small {
+    color: var(--accent);
+    background: var(--wash);
+  }
+  #storage .diskName span {
+    margin-left: auto;
+    color: var(--soft);
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+  }
+  #storage .diskPath {
+    gap: 4px;
+    margin-top: 4px;
+  }
+  #storage .diskPath output {
+    flex: 1;
+    min-width: 0;
+    user-select: text;
+    line-height: 1.42;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+    white-space: normal;
+    font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+  }
+  #storage .diskPath button:last-child,
+  #storage #clearDiskCache {
+    border: 1px solid var(--line);
+    padding-inline: 10px;
+  }
+  #storage .cacheTools {
+    margin: 12px 0 6px;
+  }
+  #storage #clearResult {
+    font-size: 12px;
+    color: var(--accent);
+  }
+  @media (max-height: 585px) {
+    #prefs .tabs {
+      padding-block: 8px;
+    }
+    #prefs .tabs button {
+      height: 32px;
+      margin-bottom: 3px;
+    }
+    #storage .storageRow {
+      padding: 6px 0;
+    }
+    #storage .diskName {
+      gap: 5px;
+    }
+  }
+}

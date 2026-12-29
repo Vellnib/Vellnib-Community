@@ -1,0 +1,137 @@
+body {
+  --side: min(270px, 31vw);
+  --ink: #333;
+  --hot: #ececec;
+  --line: #e6e6e6;
+  --soft: #727272;
+  --pink: #db5791;
+}
+body[data-theme='book'] {
+  --paper: #fbf9f3;
+  --ink: #453e34;
+  --rail: #f3f0e7;
+  --line: #e7e0ce;
+  --hot: #eae3d6;
+  --accent: #83572b;
+  --code: #f1ece2;
+}
+body[data-theme='book'] #edit .vditor-reset {
+  font-family: Georgia, '宋体', serif;
+  line-height: 1.95;
+}
+body[data-theme='jade'] {
+  --paper: #f8fcf9;
+  --ink: #223d39;
+  --rail: #eef5f1;
+  --line: #d6e7de;
+  --hot: #dcefe5;
+  --accent: #21736a;
+  --code: #eaf3ee;
+}
+body[data-theme='jade'] #edit .vditor-reset :is(h1, h2, h3) {
+  color: #195c52;
+}
+header {
+  height: 26px;
+  padding: 0;
+  font-family: 'Microsoft YaHei UI', sans-serif;
+}
+header > div > button {
+  padding: 0 6px;
+}
+header > div > div {
+  width: 232px;
+  top: 20px;
+  padding: 4px 0;
+  border-radius: 7px;
+  box-shadow: 0 6px 16px #0003;
+  max-height: calc(100vh - 26px);
+}
+header > div > div button {
+  height: 24px;
+  border-radius: 0;
+  padding-left: 32px;
+}
+header > div > div button.hovered {
+  background: var(--hot);
+}
+header hr {
+  margin: 5px 0;
+}
+.checked:before {
+  left: 10px;
+}
+kbd {
+  font-family: 'Segoe UI', sans-serif;
+}
+nav {
+  padding: 0 12.5%;
+  height: 46px;
+  position: relative;
+}
+nav button {
+  width: 42%;
+  height: 45px;
+  border-bottom-width: 4px;
+}
+footer {
+  padding-right: 28px;
+  height: 29px;
+}
+footer button {
+  padding: 0 6px;
+}
+#edit .vditor-wysiwyg > .vditor-reset {
+  padding-top: 40px !important;
+}
+#edit .vditor-reset :is(h1, h2, h3, h4, h5, h6) {
+  line-height: 1.28;
+  margin: 1.04em 0 0.55em;
+}
+#edit .vditor-reset h1 {
+  font-size: 2.25em;
+}
+#edit .vditor-reset h2 {
+  font-size: 1.75em;
+}
+#edit .vditor-reset h3 {
+  font-size: 1.5em;
+}
+#edit .vditor-reset a {
+  color: #4183c4;
+}
+#edit .vditor-reset :not(pre) > code {
+  color: inherit;
+  border: 1px solid var(--line);
+}
+#edit .vditor-reset p {
+  margin: 0.8em 0;
+}
+#edit .vditor-reset li > p {
+  margin: 0.34em 0;
+}
+#edit .vditor-reset > :first-child {
+  margin-top: 0;
+}
+#source {
+  padding-top: 52px;
+}
+.CodeMirror-linenumber {
+  padding: 0 28px 0 9px;
+}
+.CodeMirror-cursor {
+  border-left-width: 3px;
+}
+#metrics,
+#external,
+dialog:not(#prefs) {
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  padding: 6px;
+  border-radius: 8px;
+  box-shadow: 0 8px 30px #0002;
+}
+dialog::backdrop {
+  background: #10182025;
+}

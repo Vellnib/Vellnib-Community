@@ -1,0 +1,17 @@
+<div id="storage" hidden>
+  <div class="diskHeading">
+    <h3>存储位置</h3>
+    <button type="button" id="measureStorage" title="重新计算当前目录占用">
+      <i data-lucide="refresh-cw"></i>刷新占用
+    </button>
+  </div>
+  <p id="storageInfo" role="status"></p>
+  <div id="storageList"></div>
+  <div class="cacheTools">
+    <button type="button" id="clearDiskCache"><i data-lucide="eraser"></i>清理网页磁盘缓存</button
+    ><span id="clearResult" role="status"></span>
+  </div>
+  <p id="storageHint">
+    占用按当前目录统计。清理只处理网页磁盘缓存，保留编辑器设置、运行组件、草稿和历史。文档和图片位置不变。
+  </p>
+</div>

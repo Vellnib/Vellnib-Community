@@ -1,0 +1,89 @@
+@media screen {
+  /* Keep CodeMirror's scrollbar on the viewport edge, with a centered text measure. */
+  #source {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    min-width: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+  #source .CodeMirror {
+    box-sizing: border-box;
+    padding-inline: max(10px, calc((100% - var(--measure, 800px) - 56px) / 2));
+  }
+  #source .CodeMirror-scroll {
+    clip-path: inset(0 50px 0 0);
+  }
+  #source .CodeMirror-scroll::-webkit-scrollbar-thumb {
+    background: transparent !important;
+    border: 0;
+  }
+  #source .CodeMirror-lines {
+    padding-top: 30px;
+  }
+  #source .CodeMirror-vscrollbar {
+    right: 0;
+  }
+  #source .CodeMirror-linenumber {
+    padding-right: 18px;
+  }
+  #signature {
+    letter-spacing: -0.3px;
+    gap: 7px;
+    min-width: max-content;
+  }
+  #signature small {
+    white-space: nowrap;
+  }
+  #toggleSide {
+    flex: none;
+    height: 30px;
+    width: 30px;
+    justify-content: center;
+    padding: 0;
+    color: var(--soft);
+  }
+  .collapsed #toggleSide {
+    color: var(--accent);
+    background: var(--wash);
+  }
+  #docLine #noteTitle,
+  body:not(.raw) #docLine #noteTitle {
+    display: none;
+  }
+  #status {
+    margin-left: 0;
+  }
+  body:not(.collapsed) #addTab,
+  .home aside .createRow,
+  .home aside #recent,
+  .home aside #files > label,
+  .home #sideEnd [data-do='help'],
+  .home #addTab {
+    display: none;
+  }
+  .home aside nav {
+    margin-top: 14px;
+  }
+  @media (max-width: 1110px) {
+    #signature small {
+      display: none;
+    }
+    #signature {
+      padding-inline: 12px;
+    }
+  }
+  @media (max-width: 780px) {
+    #signature {
+      font-size: 14px;
+      padding-inline: 7px;
+    }
+    #menuLine {
+      gap: 2px;
+    }
+    .menuEnd {
+      gap: 1px;
+    }
+  }
+}

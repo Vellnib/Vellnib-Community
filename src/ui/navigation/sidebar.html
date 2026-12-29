@@ -1,0 +1,33 @@
+<aside aria-label="文档导航">
+  <div class="createRow">
+    <button data-do="new" title="新建 Ctrl+N"><i data-lucide="square-pen"></i>新建文档</button
+    ><button data-do="open" title="打开文档 Ctrl+O"><i data-lucide="folder-open"></i></button>
+  </div>
+  <nav>
+    <button data-do="files"><i data-lucide="files"></i>文件</button
+    ><button data-do="outline" class="on"><i data-lucide="list-tree"></i>大纲</button>
+  </nav>
+  <section id="tree"></section>
+  <section id="files" hidden>
+    <div class="tools">
+      <button data-do="folder" title="打开文件夹">
+        <i data-lucide="folder-open"></i><span id="rootName">打开文件夹…</span>
+      </button>
+      <button data-do="refresh" title="刷新文件树"><i data-lucide="refresh-cw"></i></button>
+      <button data-do="search" title="在文件夹中搜索"><i data-lucide="search"></i></button>
+    </div>
+    <div id="picker" hidden>
+      <div><button data-do="byName">文件名</button><button data-do="search">全文搜索</button></div>
+      <input id="query" type="search" placeholder="输入关键词" /><small id="total"></small>
+    </div>
+    <div id="matches" hidden></div>
+    <div id="folder"></div>
+    <label>最近打开</label>
+    <div id="recent"></div>
+  </section>
+  <div id="sideEnd">
+    <button data-do="history"><i data-lucide="history"></i>历史与恢复<span id="badge" hidden></span></button
+    ><button data-do="help"><i data-lucide="book-open"></i>使用指南</button>
+  </div>
+  <div id="handle"></div>
+</aside>

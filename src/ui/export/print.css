@@ -1,0 +1,41 @@
+@media print {
+  @page {
+    size: A4;
+    margin: 20mm;
+  }
+  html,
+  body {
+    display: block !important;
+    height: auto !important;
+    overflow: visible !important;
+    background: white !important;
+    color: black !important;
+    color-scheme: light !important;
+  }
+  body > *:not(#print) {
+    display: none !important;
+  }
+  #print {
+    display: block !important;
+    --accent: #22584e;
+    --line: #ddd;
+    --soft: #555;
+    --code: #eee;
+    --size: 11pt;
+    color: #222;
+  }
+  #print pre,
+  #print tr,
+  #print img {
+    break-inside: avoid;
+    white-space: pre-wrap;
+    max-width: 100%;
+  }
+  #print :is(h1, h2, h3) {
+    break-after: avoid;
+  }
+  #print code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}

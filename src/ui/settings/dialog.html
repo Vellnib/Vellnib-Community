@@ -1,0 +1,36 @@
+<dialog id="prefs" aria-labelledby="prefsTitle">
+  <form method="dialog" novalidate>
+    <div class="caption">
+      <img src="/mark.svg" width="24" alt="" /><span id="prefsTitle">设置</span
+      ><button type="button" value="cancel" title="关闭" aria-label="关闭设置">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+    <div class="panes">
+      <div class="tabs">
+        <button type="button" data-tab="write"><i data-lucide="pen-line"></i>编辑器</button>
+        <button type="button" data-tab="docs"><i data-lucide="folder"></i>文件与保存</button>
+        <button type="button" data-tab="images"><i data-lucide="image"></i>图片</button>
+        <button type="button" data-tab="storage"><i data-lucide="hard-drive"></i>存储</button>
+        <button type="button" data-tab="look"><i data-lucide="palette"></i>外观</button>
+        <button type="button" data-tab="keys"><i data-lucide="keyboard"></i>快捷键</button>
+      </div>
+      <div class="pages">
+        <!-- include settings/editor.html -->
+        <!-- include settings/documents.html -->
+        <!-- include settings/images.html -->
+        <!-- include settings/storage.html -->
+        <!-- include settings/appearance.html -->
+        <!-- include settings/shortcuts.html -->
+      </div>
+    </div>
+    <div id="prefsFeedback" role="status" hidden>
+      <span></span><button type="button" id="undoDefaults" hidden>撤销</button>
+    </div>
+    <div class="bottom">
+      <button type="button" id="defaults" title="将全部设置填为默认值，应用后生效">
+        <i data-lucide="rotate-ccw"></i>恢复默认值</button
+      ><button type="button" value="cancel">取消</button><button type="submit" value="ok">应用</button>
+    </div>
+  </form>
+</dialog>

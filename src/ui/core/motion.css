@@ -1,0 +1,55 @@
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes menuEnter {
+    from {
+      opacity: 0.35;
+      transform: translateY(-3px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes dialogEnter {
+    from {
+      opacity: 0.15;
+      transform: translateY(5px) scale(0.99);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes pageEnter {
+    from {
+      opacity: 0.48;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  dialog[open] {
+    animation: dialogEnter 0.15s ease-out;
+  }
+  dialog[open]::backdrop {
+    animation: pageEnter 0.12s ease-out;
+  }
+  header > div > div:not([hidden]),
+  #metrics:not([hidden]),
+  #find:not([hidden]),
+  #float:not([hidden]) {
+    animation: menuEnter 0.1s ease-out;
+  }
+  button:not(.vditor-icon) {
+    transition:
+      background-color 0.1s,
+      color 0.1s,
+      border-color 0.1s;
+  }
+  #edit .vditor-reset > [data-block] {
+    transition: opacity 0.15s;
+  }
+  #tree,
+  #files {
+    scroll-behavior: smooth;
+  }
+}

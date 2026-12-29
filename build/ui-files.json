@@ -1,0 +1,128 @@
+{
+  "app.js": [
+    "core/state.js",
+    "shell/menu.js",
+    "shell/notifications.js",
+    "editor/content.js",
+    "editor/modes.js",
+    "navigation/recent.js",
+    "core/messages.js",
+    "navigation/outline.js",
+    "editor/commands.js",
+    "editor/find.js",
+    "shell/events.js",
+    "editor/initialize.js"
+  ],
+  "workspace.js": [
+    "settings/preferences.js",
+    "settings/shortcuts.js",
+    "editor/autosave.js",
+    "navigation/tree.js",
+    "navigation/search.js",
+    "navigation/messages.js",
+    "editor/insert.js",
+    "editor/selection.js",
+    "editor/replace.js",
+    "editor/clipboard.js"
+  ],
+  "desktop.js": [
+    "editor/statistics.js",
+    "navigation/quick-open.js",
+    "editor/table.js",
+    "editor/format.js",
+    "shell/actions.js",
+    "editor/position.js",
+    "navigation/fold.js"
+  ],
+  "studio.js": [
+    "shell/toolbar.js",
+    "home/home.js",
+    "shell/status.js",
+    "history/history.js"
+  ],
+  "preferences.js": [
+    "settings/navigation.js",
+    "settings/image-preview.js",
+    "settings/dialog.js",
+    "settings/image-actions.js",
+    "settings/apply.js"
+  ],
+  "preferences.css": [
+    "settings/settings.css",
+    "settings/images.css",
+    "settings/responsive.css",
+    "editor/source.css",
+    "settings/storage.css"
+  ],
+  "desktop.css": [
+    "shell/desktop.css",
+    "editor/statistics.css",
+    "navigation/quick-open.css",
+    "editor/table.css",
+    "navigation/outline.css"
+  ],
+  "studio.css": [
+    "shell/frame.css",
+    "editor/layout.css",
+    "home/home.css",
+    "history/history.css",
+    "shell/responsive.css"
+  ],
+  "workspace.css": [
+    "navigation/navigation.css",
+    "editor/selection.css",
+    "settings/dialog.css",
+    "export/images.css"
+  ],
+  "style.css": [
+    "core/base.css",
+    "editor/typography.css",
+    "shell/status.css",
+    "export/print.css"
+  ],
+  "export.js": [
+    "export/render.js"
+  ],
+  "release.js": [
+    "export/formats.js"
+  ],
+  "release.css": [
+    "export/export.css",
+    "core/motion.css",
+    "editor/tables.css",
+    "export/layout.css"
+  ],
+  "tabs.js": [
+    "shell/tabs.js"
+  ],
+  "tabs.css": [
+    "shell/tabs.css",
+    "editor/panels.css",
+    "editor/find.css",
+    "home/cover.css"
+  ],
+  "images.js": [
+    "editor/images.js"
+  ],
+  "storage.js": [
+    "settings/storage.js"
+  ],
+  "window.html": [
+    "window/window.html"
+  ],
+  "window.js": [
+    "window/window.js"
+  ],
+  "guide.md": [
+    "help/guide.md"
+  ],
+  "examples.md": [
+    "help/examples.md"
+  ],
+  "mark.svg": [
+    "assets/mark.svg"
+  ],
+  "lake.svg": [
+    "assets/lake.svg"
+  ]
+}

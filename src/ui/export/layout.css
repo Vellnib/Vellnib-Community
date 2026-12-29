@@ -1,0 +1,137 @@
+@media screen {
+  /* Keep the outer dialog steady while categories and Pandoc status change. */
+  #exportDialog[open]:not(.importing) {
+    display: flex;
+    flex-direction: column;
+    height: min(548px, 93vh);
+    overflow: hidden;
+  }
+  #exportDialog .formats {
+    height: auto;
+    flex: 1;
+    min-height: 0;
+  }
+  #exportDialog :is(.caption, .bottom, #pluginInfo) {
+    flex: none;
+  }
+  #exportDialog #exportTabs {
+    flex: none;
+  }
+  #exportDialog #exportTypes {
+    min-width: 0;
+    overscroll-behavior: contain;
+  }
+  #exportTypes button {
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr) auto;
+    text-align: left;
+    border-radius: 9px;
+  }
+  #exportTypes b {
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  #exportTabs,
+  #exportTypes,
+  #jumpList,
+  #timeline,
+  #excerpt {
+    scrollbar-width: thin;
+  }
+  #pluginInfo button,
+  #exportNow {
+    white-space: nowrap;
+  }
+  #exportTabs button {
+    white-space: nowrap;
+  }
+  #exportDialog .bottom {
+    gap: 10px;
+  }
+  #exportNow {
+    height: 34px;
+  }
+  #exportHint {
+    line-height: 1.4;
+  }
+  #exportNow:enabled:hover {
+    background: color-mix(in srgb, var(--accent) 88%, var(--ink));
+    color: var(--paper);
+  }
+  #exportTabs button.active {
+    font-weight: 600;
+  }
+  #exportTypes button:focus-visible {
+    outline-offset: 0;
+  }
+  @media (max-height: 560px), (max-width: 690px) {
+    #exportDialog .caption {
+      height: 45px;
+      padding-inline: 14px 10px;
+    }
+    #exportDialog .bottom {
+      height: 50px;
+      padding: 0 14px;
+    }
+    #exportDialog #exportTabs {
+      width: 131px;
+      padding: 8px 6px;
+    }
+    #exportTabs button {
+      height: 33px;
+      margin-bottom: 2px;
+      padding: 0 8px;
+      gap: 7px;
+    }
+    #exportDialog #exportTypes {
+      padding: 10px;
+      gap: 7px;
+    }
+    #exportTypes button {
+      padding: 7px 9px;
+      height: 58px;
+      gap: 3px 5px;
+      align-content: center;
+    }
+    #exportTypes b {
+      font-size: 13px;
+    }
+    #exportTypes span {
+      font-size: 11px;
+    }
+    #exportTypes small {
+      font-size: 11.5px;
+    }
+    #pluginInfo {
+      padding: 8px 13px;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    #pluginInfo div {
+      min-width: 160px;
+    }
+    #pluginInfo button {
+      height: 28px;
+      padding-inline: 7px;
+    }
+    #pluginInfo p {
+      margin-top: 1px;
+    }
+  }
+  @media (max-width: 535px) {
+    #exportDialog #exportTabs {
+      width: 105px;
+    }
+    #exportDialog #exportTabs svg {
+      display: none;
+    }
+    #exportDialog #exportTypes {
+      grid-template-columns: 1fr;
+    }
+    #exportDialog #exportTypes button {
+      height: 54px;
+    }
+  }
+}

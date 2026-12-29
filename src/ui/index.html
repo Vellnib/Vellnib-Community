@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Vellnib</title>
+    <link rel="stylesheet" href="/v/dist/index.css" />
+    <link rel="stylesheet" href="/cm/codemirror.css" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/workspace.css" />
+    <link rel="stylesheet" href="/desktop.css" />
+    <link rel="stylesheet" href="/release.css" />
+    <link rel="stylesheet" href="/studio.css" />
+    <link rel="stylesheet" href="/tabs.css" />
+    <link rel="stylesheet" href="/preferences.css" />
+    <style id="userStyle"></style>
+  </head>
+  <body>
+    <!-- include shell/menu.html -->
+    <div id="workspace">
+      <!-- include navigation/sidebar.html -->
+      <main>
+        <!-- include shell/tabs.html -->
+        <!-- include home/home.html -->
+        <!-- include editor/editor.html -->
+      </main>
+    </div>
+    <!-- include history/history.html -->
+    <!-- include help/about.html -->
+    <!-- include settings/dialog.html -->
+    <!-- include navigation/quick-open.html -->
+    <!-- include editor/tools.html -->
+    <!-- include export/dialog.html -->
+    <div id="toast" role="status" hidden></div>
+    <article id="print" class="vditor-reset"></article>
+    <script src="/lucide.js"></script>
+    <script src="/v/dist/index.min.js"></script>
+    <script src="/cm/codemirror.js"></script>
+    <script src="/cm/markdown.js"></script>
+    <script src="/cm/active-line.js"></script>
+    <script src="/cm/searchcursor.js"></script>
+    <script src="/purify.js"></script>
+    <script id="vditorIconScript" src="/v/dist/js/icons/ant.js"></script>
+    <script src="/app.js"></script>
+    <script src="/workspace.js"></script>
+    <script src="/export.js"></script>
+    <script src="/desktop.js"></script>
+    <script src="/release.js"></script>
+    <script src="/studio.js"></script>
+    <script src="/tabs.js"></script>
+    <script src="/images.js"></script>
+    <script src="/storage.js"></script>
+    <script src="/preferences.js"></script>
+  </body>
+</html>

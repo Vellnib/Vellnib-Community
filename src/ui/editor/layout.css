@@ -1,0 +1,64 @@
+@media screen {
+  #edit .vditor-wysiwyg > .vditor-reset {
+    padding: 36px max(clamp(20px, 4vw, 56px), calc((100% - var(--measure, 800px)) / 2)) 36vh !important;
+  }
+  #edit .vditor-reset h1 {
+    font-size: 2.03em;
+    letter-spacing: -0.025em;
+    border: 0;
+  }
+  #edit .vditor-reset h2 {
+    font-size: 1.5em;
+    border: 0;
+    margin-top: 1.55em;
+  }
+  #edit .vditor-reset a {
+    color: var(--accent);
+    text-underline-offset: 0.2em;
+  }
+  #edit .vditor-reset blockquote {
+    border-color: var(--accent);
+    background: var(--rail);
+    padding: 2px 18px;
+    border-radius: 0 8px 8px 0;
+  }
+  #edit .vditor-reset table {
+    font-size: 0.94em;
+  }
+  #edit .vditor-reset th {
+    background: var(--wash) !important;
+    text-align: left;
+  }
+  #edit .vditor-reset table:has(tr > :nth-child(2):last-child) :is(th, td):first-child {
+    min-width: 7em;
+  }
+  #edit .vditor-reset :not(pre) > code {
+    color: var(--accent);
+    border: 0;
+  }
+  #edit .vditor-reset hr {
+    height: 1px;
+    background: var(--line);
+  }
+  #source {
+    padding-top: 24px;
+  }
+  footer {
+    height: 32px;
+    padding: 0 16px;
+    gap: 6px;
+    border-top: 1px solid var(--line);
+    font-size: 11px;
+  }
+  footer:after {
+    content: 'UTF-8';
+    border-left: 1px solid var(--line);
+    padding-left: 12px;
+  }
+  #find {
+    top: 54px;
+  }
+  #replace {
+    top: 96px;
+  }
+}

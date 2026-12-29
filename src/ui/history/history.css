@@ -1,0 +1,68 @@
+@media screen {
+  #vault,
+  #infoSheet {
+    width: min(800px, 92vw);
+    padding: 0;
+    max-height: 92vh;
+  }
+  #infoSheet {
+    width: min(588px, 92vw);
+  }
+  #infoSheet article {
+    padding: 12px 28px 22px;
+    line-height: 1.85;
+    user-select: text;
+    overflow: auto;
+    max-height: calc(88vh - 122px);
+  }
+  #infoSheet h2 {
+    font-size: 15px;
+  }
+  #vaultGrid {
+    display: grid;
+    grid-template-columns: 228px 1fr;
+    height: min(48vh, 450px);
+  }
+  #timeline {
+    background: var(--rail);
+    padding: 12px;
+    border-right: 1px solid var(--line);
+    overflow: auto;
+  }
+  #timeline button {
+    padding: 10px;
+    width: 100%;
+    display: grid;
+    gap: 6px;
+    overflow: hidden;
+  }
+  #timeline button b {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  #timeline button.selected {
+    background: var(--wash);
+    color: var(--accent);
+  }
+  #excerpt {
+    font:
+      14px/1.8 Consolas,
+      'Microsoft YaHei',
+      monospace;
+    padding: 22px;
+    margin: 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    overflow: auto;
+    user-select: text;
+  }
+  #vault .bottom span {
+    margin-left: auto;
+    font-size: 12px;
+    color: var(--soft);
+  }
+  #removeOne {
+    color: #b4463a;
+  }
+}

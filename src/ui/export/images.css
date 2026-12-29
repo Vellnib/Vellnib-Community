@@ -1,0 +1,27 @@
+#edit .vditor-reset svg:not(.lucide),
+#print svg {
+  max-width: 100%;
+  height: auto;
+}
+@media screen {
+  #print.preparing {
+    display: block !important;
+    position: fixed;
+    top: 0;
+    left: -3000px;
+    width: 710px;
+    background: white;
+    color: black;
+  }
+}
+@media print {
+  #print img,
+  #print svg {
+    max-width: 100%;
+    height: auto;
+  }
+  #print table {
+    display: table;
+    width: 100%;
+  }
+}

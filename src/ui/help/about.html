@@ -1,0 +1,42 @@
+<dialog id="infoSheet">
+  <div class="caption">
+    <img src="/mark.svg" width="24" />Vellnib @VERSION@ 社区版<button data-dismiss title="关闭">
+      <i data-lucide="x"></i>
+    </button>
+  </div>
+  <article>
+    <h2>本地数据与隐私</h2>
+    <p>
+      文档在本机读写。Vellnib
+      不设账号，不主动上传笔记、路径或剪贴板内容，不接入广告和统计服务。打开外部下载页时会使用系统浏览器。
+    </p>
+    <p>
+      设置、工作目录和最近文档路径保存在当前 Windows
+      用户的本机应用数据目录。可从文件菜单清空最近记录。为显示旧文档里的图片，Vellnib
+      在本机保留已选择的图库路径，只加载其中由 Vellnib 命名的图片。切换设置不会移动或删除图片。WebView2
+      运行环境由微软提供。
+    </p>
+    <p>
+      可在「设置 →
+      存储」调整应用数据、草稿与历史和编辑器缓存的位置。目录记录保留在原始本机数据目录。更换目录后，旧副本仍在原位置。
+    </p>
+    <p>
+      停止编辑约 1
+      秒后写入恢复草稿，切换标签会保留草稿，正常保存或主动放弃更改时会清理对应草稿。保存文件前保留旧内容，每篇最多
+      20 版，历史合计约 96 MB。草稿与版本由 Windows
+      当前用户凭据加密。可在历史与恢复中逐条删除。原始笔记仍是普通文件。
+    </p>
+    <p>
+      扩展导出和导入会把所选内容传给本机 Pandoc
+      进程处理，请仅选择可信来源的程序。卸载 Vellnib 时会保留本地设置、草稿和历史。
+    </p>
+    <h2>开源软件与组件</h2>
+    <p>
+      使用 Vditor、Lute、CodeMirror、Lucide、DOMPurify、Mermaid、KaTeX 和 highlight.js 等组件。扩展转换组件
+      Pandoc 另行安装。
+    </p>
+  </article>
+  <div class="bottom">
+    <button id="openLicenses">查看许可文件</button><button data-dismiss>完成</button>
+  </div>
+</dialog>

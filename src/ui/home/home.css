@@ -1,0 +1,142 @@
+@media screen {
+  #startPage {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    background: var(--paper);
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+  .home #edit,
+  .home footer,
+  .home #docLine,
+  .home #ribbon,
+  .raw #ribbon {
+    display: none;
+  }
+  .startContent {
+    width: min(920px, 89%);
+    margin: clamp(26px, 6vh, 68px) auto 44px;
+  }
+  .cover {
+    background: #dfede6 url(/lake.svg) right center/cover no-repeat;
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    color: #173e38;
+  }
+  .cover > div {
+    padding: clamp(20px, 3vw, 38px);
+    background: linear-gradient(90deg, #e1efe7 0%, #e1efe7b0 26%, transparent 63%);
+  }
+  .cover small {
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    font-size: 12px;
+    color: #496e66;
+  }
+  .cover h1 {
+    margin: 9px 0 24px;
+    font-size: 28px;
+    font-weight: 650;
+    letter-spacing: 1px;
+  }
+  .cover button {
+    display: inline-flex;
+    height: 34px;
+    padding: 0 14px;
+    margin-right: 10px;
+    vertical-align: top;
+  }
+  .cover button:last-child {
+    color: #245f55;
+    background: #ffffffba;
+    border: 1px solid #215f5326;
+  }
+  .cover button:last-child:hover {
+    background: white;
+  }
+  .sectionTitle {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 28px 0 13px;
+    gap: 6px;
+  }
+  .sectionTitle button {
+    margin-left: auto;
+    font-weight: 400;
+    color: var(--soft);
+    font-size: 12px;
+    padding: 5px;
+  }
+  #templates {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 13px;
+  }
+  #templates button {
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    gap: 3px 12px;
+    align-items: center;
+    min-height: 78px;
+    padding: 14px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  #templates button svg {
+    grid-row: span 2;
+    width: 35px;
+    height: 35px;
+    padding: 8px;
+    border-radius: 11px;
+    color: var(--accent);
+    background: var(--wash);
+  }
+  #templates button:nth-child(2) svg {
+    background: #f7ecdc;
+    color: #96652b;
+  }
+  #templates button:nth-child(3) svg {
+    background: #e8edf9;
+    color: #4966a1;
+  }
+  #templates small {
+    color: var(--soft);
+    font-size: 11px;
+  }
+  #homeNotes {
+    border-top: 1px solid var(--line);
+  }
+  #homeNotes button,
+  #recoverBanner {
+    height: 46px;
+    width: 100%;
+    gap: 12px;
+  }
+  #homeNotes button span {
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
+  #homeNotes button svg:first-child {
+    color: var(--accent);
+  }
+  #homeNotes small {
+    margin-left: auto;
+    color: var(--soft);
+  }
+  #homeNotes svg:last-child {
+    color: var(--soft);
+    margin-left: auto;
+    width: 14px;
+  }
+  #homeNotes small + svg:last-child {
+    margin-left: 0;
+  }
+  #recoverBanner {
+    margin-top: 14px;
+    background: var(--wash);
+    color: var(--accent);
+  }
+}

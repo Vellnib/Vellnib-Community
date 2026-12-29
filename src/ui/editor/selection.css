@@ -1,0 +1,43 @@
+#replace {
+  position: absolute;
+  z-index: 51;
+  right: 20px;
+  top: 44px;
+  background: var(--paper);
+  box-shadow: 0 4px 13px #0002;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 12px;
+}
+#replace button {
+  height: 28px;
+}
+#replace input {
+  width: 165px;
+}
+#float {
+  position: fixed;
+  z-index: 72;
+  padding: 4px;
+  gap: 2px;
+  background: var(--paper);
+  border-radius: 8px;
+  box-shadow:
+    0 3px 16px #0002,
+    0 0 0 1px var(--line);
+}
+#float button {
+  width: 32px;
+  height: 29px;
+  padding: 0;
+  justify-content: center;
+}
+#float button svg {
+  width: 17px;
+  height: 17px;
+}
+#float button:nth-child(3),
+#float button:nth-child(6) {
+  margin-left: 5px;
+}

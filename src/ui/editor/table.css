@@ -1,0 +1,39 @@
+#gridBox {
+  width: 295px;
+}
+#gridBox h3 {
+  margin: 12px 15px;
+}
+#grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 3px;
+  margin: 18px;
+}
+#grid button {
+  border: 1px solid var(--line);
+  border-radius: 1px;
+  height: 19px;
+  padding: 0;
+}
+#grid .chosen {
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
+  border-color: var(--accent);
+}
+.dimensions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  margin: 14px;
+}
+.dimensions input {
+  width: 60px;
+  padding: 5px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+}
+#gridBox .bottom {
+  height: 48px;
+}

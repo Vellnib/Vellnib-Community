@@ -1,0 +1,45 @@
+/* Natural column widths with wrapping in both the editor and the print surface. */
+#edit .vditor-reset table,
+#print table {
+  width: 100%;
+  max-width: 100%;
+  table-layout: auto;
+  word-break: normal;
+}
+#edit .vditor-reset table :is(th, td),
+#print table :is(th, td) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  min-width: 0;
+  vertical-align: top;
+  padding: 6px clamp(5px, 1vw, 12px);
+}
+#edit .vditor-reset table :is(code, a),
+#print table :is(code, a) {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+#edit .vditor-reset :not(pre) > code,
+#print :not(pre) > code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#edit .vditor-reset table :is(td, th):first-child,
+#print table :is(td, th):first-child {
+  min-width: 4.5em;
+}
+#edit .vditor-reset table:has(tr > :nth-child(8)) {
+  display: block;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+#edit .vditor-reset table:has(tr > :nth-child(8)) :is(th, td) {
+  min-width: 7em;
+}
+#print table:has(tr > :nth-child(8)) :is(td, th) {
+  min-width: 0;
+  padding: 4px;
+  font-size: 0.86em;
+}

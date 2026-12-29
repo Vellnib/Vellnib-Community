@@ -1,0 +1,146 @@
+#edit,
+#source {
+  flex: 1;
+  min-height: 0;
+  border: none;
+  user-select: text;
+}
+#edit .vditor-content,
+#edit .vditor-wysiwyg,
+#edit .vditor-reset {
+  background: var(--paper);
+  color: var(--ink);
+}
+#edit .vditor-wysiwyg > .vditor-reset {
+  padding: 42px max(42px, calc((100% - 800px) / 2)) 42vh !important;
+  caret-color: var(--ink);
+  min-height: 100%;
+  max-width: none;
+}
+#edit .vditor-reset,
+#print {
+  font:
+    var(--size) / 1.78 'Segoe UI',
+    'Microsoft YaHei',
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+#edit .vditor-reset :is(h1, h2, h3, h4, h5, h6),
+#print :is(h1, h2, h3, h4, h5, h6) {
+  line-height: 1.4;
+  margin: 1.45em 0 0.65em;
+  font-weight: 600;
+  color: inherit;
+  scroll-margin-top: 42px;
+}
+#edit .vditor-reset > :first-child,
+#print > :first-child {
+  margin-top: 0;
+}
+#edit .vditor-reset :is(h1, h2),
+#print :is(h1, h2) {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.28em;
+}
+#edit .vditor-reset :is(h1, h2, h3, h4, h5, h6)::before {
+  display: none !important;
+}
+#edit .vditor-reset h1,
+#print h1 {
+  font-size: 2.12em;
+}
+#edit .vditor-reset h2,
+#print h2 {
+  font-size: 1.64em;
+}
+#edit .vditor-reset p,
+#print p {
+  margin: 0 0 0.86em;
+}
+#edit .vditor-reset a {
+  color: var(--accent);
+}
+#edit .vditor-reset blockquote,
+#print blockquote {
+  border-left: 4px solid #c8cdce;
+  margin: 1em 0;
+  color: var(--soft);
+  padding: 0 1em;
+}
+#edit .vditor-reset :not(pre) > code,
+#print :not(pre) > code {
+  background: var(--code);
+  padding: 0.15em 0.32em;
+  color: var(--accent);
+  font:
+    0.9em Consolas,
+    monospace;
+  border-radius: 3px;
+}
+#edit .vditor-reset pre > code {
+  background: var(--code);
+}
+#edit .vditor-reset table {
+  display: table;
+  width: 100%;
+}
+#edit .vditor-reset table :is(td, th) {
+  border-color: var(--line);
+  padding: 6px 12px;
+  color: var(--ink);
+}
+#edit .vditor-reset table tr {
+  background: var(--paper);
+}
+#edit .vditor-reset table tr:nth-child(even),
+#edit .vditor-reset table th {
+  background: var(--rail);
+}
+.focus #edit .vditor-reset:has(> .current-block) > :not(.current-block) {
+  opacity: 0.38;
+}
+#source {
+  padding: 54px 0 0;
+  width: min(800px, calc(100% - 76px));
+  margin: auto;
+}
+.CodeMirror {
+  font:
+    calc(var(--size) - 1px) / 1.75 Consolas,
+    'Microsoft YaHei',
+    monospace;
+  background: var(--paper);
+  color: var(--ink);
+  height: 100%;
+}
+.CodeMirror-lines {
+  padding: 0 0 45vh;
+}
+.CodeMirror-gutters {
+  background: var(--paper);
+  border: 0;
+}
+.CodeMirror-linenumber {
+  padding: 0 23px 0 4px;
+  font-size: 0.86em;
+  color: var(--soft);
+}
+.CodeMirror-activeline-background,
+.CodeMirror-activeline-gutter {
+  background: var(--code);
+}
+.CodeMirror-cursor {
+  border-left: 2px solid var(--pink);
+}
+.cm-s-default .cm-header,
+.cm-s-default .cm-link {
+  color: var(--accent);
+}
+.cm-s-default .cm-comment,
+.cm-s-default .cm-string,
+.cm-s-default .cm-variable-2 {
+  color: var(--cm);
+}
+.cm-s-default .cm-quote {
+  color: var(--soft);
+}

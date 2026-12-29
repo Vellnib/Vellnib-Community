@@ -1,0 +1,141 @@
+header > div > div {
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+}
+#edit .vditor-wysiwyg > .vditor-reset {
+  padding: 42px max(42px, calc((100% - var(--measure, 800px)) / 2)) 42vh !important;
+}
+#edit .vditor-reset {
+  font-family: 'Segoe UI', var(--font), sans-serif;
+  line-height: var(--lineHeight);
+}
+#source {
+  width: min(var(--measure), calc(100% - 76px));
+}
+#files {
+  padding: 6px 10px 18px;
+}
+#files .tools,
+#picker > div,
+#float,
+#replace,
+.caption,
+.bottom,
+.panes,
+.pages label,
+#files #folder button,
+#matches button,
+summary {
+  display: flex;
+  align-items: center;
+}
+#files .tools button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: auto;
+  padding: 0 6px;
+}
+#files .tools button:first-child {
+  flex: 1;
+  min-width: 0;
+}
+#files span,
+summary {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#files summary {
+  list-style: none;
+  cursor: pointer;
+  gap: 4px;
+  padding: 0 1px;
+  height: 30px;
+  border-radius: 4px;
+}
+#files details details,
+#files details button {
+  margin-left: 15px;
+}
+#files details button {
+  width: calc(100% - 15px);
+}
+#files summary:hover {
+  background: var(--hot);
+}
+#files summary svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+  color: var(--soft);
+  stroke-width: 1.6;
+}
+#files summary svg + svg {
+  color: var(--accent);
+  margin-right: 3px;
+}
+#files details[open] > summary svg:first-child {
+  transform: rotate(90deg);
+}
+#files button:focus-visible,
+summary:focus-visible {
+  outline: 1px solid var(--accent);
+}
+#files #folder button,
+#matches button {
+  padding: 0 6px;
+  font-size: 13px;
+  min-width: 0;
+}
+#files #folder button svg,
+#matches button svg {
+  width: 14px;
+  height: 14px;
+  color: var(--soft);
+}
+#folder {
+  margin-top: 9px;
+}
+#matches button:has(small) {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  height: auto;
+  gap: 4px;
+  padding: 6px;
+}
+#matches small {
+  grid-column: 1/-1;
+  white-space: normal;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  color: var(--soft);
+}
+#picker > div {
+  margin: 8px 0;
+  gap: 4px;
+}
+#picker button {
+  justify-content: center;
+  height: 26px;
+  font-size: 12px;
+}
+#picker input,
+#replace input,
+.pages :is(select, input, textarea) {
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 6px 9px;
+  outline-color: var(--accent);
+}
+#picker input {
+  width: 100%;
+}
+#total {
+  display: block;
+  margin: 8px 4px;
+  font-size: 12px;
+  color: var(--soft);
+}

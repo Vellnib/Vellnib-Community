@@ -1,0 +1,257 @@
+* {
+  box-sizing: border-box;
+}
+[hidden],
+#edit .vditor-toolbar,
+#print {
+  display: none !important;
+}
+body {
+  --paper: #fff;
+  --ink: #2f3235;
+  --soft: #717578;
+  --rail: #fafafa;
+  --line: #e8e8e8;
+  --hot: #eceeef;
+  --accent: #29695f;
+  --side: clamp(210px, 18vw, 270px);
+  --size: 16px;
+  --code: #f5f6f7;
+  --pink: #c04e80;
+  --cm: #7c4189;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    13px 'Microsoft YaHei UI',
+    sans-serif;
+  overflow: hidden;
+  user-select: none;
+}
+body[data-theme='warm'] {
+  --paper: #fffbf2;
+  --ink: #433931;
+  --rail: #f6efdf;
+  --line: #e9decb;
+  --hot: #eee4cf;
+  --code: #f5eddd;
+  --accent: #906125;
+}
+body[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #202326;
+  --ink: #e0e4e6;
+  --soft: #a3a9ae;
+  --rail: #1b1d20;
+  --line: #393c40;
+  --hot: #383f45;
+  --accent: #8ad2c3;
+  --code: #2c3136;
+  --pink: #f09ebf;
+  --cm: #dfadeb;
+}
+button,
+input,
+kbd {
+  font: inherit;
+  color: inherit;
+}
+button {
+  display: flex;
+  align-items: center;
+  border: 0;
+  cursor: pointer;
+  background: transparent;
+  padding: 0 9px;
+  gap: 8px;
+  border-radius: 4px;
+  text-align: left;
+}
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+button:enabled:hover,
+.open,
+header > div:has(> div:not([hidden])) > button {
+  background: var(--hot);
+  color: var(--ink);
+}
+button svg {
+  width: 16px;
+  height: 16px;
+  stroke-width: 1.65;
+  flex-shrink: 0;
+}
+header,
+nav,
+footer,
+#find {
+  display: flex;
+  align-items: center;
+  flex: none;
+}
+header {
+  height: 25px;
+  padding: 0 2px;
+  font-size: 12px;
+  position: relative;
+  z-index: 100;
+}
+header > div {
+  position: relative;
+}
+header > div > button {
+  height: 24px;
+  padding: 0 7px;
+}
+header > div > div,
+#find {
+  position: absolute;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--paper);
+  box-shadow: 0 5px 19px #0002;
+  padding: 5px;
+}
+header > div > div {
+  width: 233px;
+  top: 100%;
+  left: 0;
+}
+header > div > div button {
+  height: 28px;
+  width: 100%;
+  padding-left: 24px;
+  position: relative;
+}
+.checked:before {
+  content: '✓';
+  position: absolute;
+  left: 7px;
+  color: var(--accent);
+}
+kbd {
+  margin-left: auto;
+  color: var(--soft);
+  font-size: 12px;
+}
+header hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 4px 0;
+}
+#workspace {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+}
+aside {
+  background: var(--rail);
+  width: var(--side);
+  position: relative;
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+}
+.collapsed aside,
+body:not(.raw) footer button span {
+  display: none;
+}
+
+#handle {
+  cursor: col-resize;
+  position: absolute;
+  top: 0;
+  right: -3px;
+  width: 6px;
+  height: 100%;
+  z-index: 5;
+}
+nav {
+  height: 46px;
+  padding: 0 7%;
+  justify-content: space-between;
+}
+nav button {
+  height: 41px;
+  justify-content: center;
+  width: 39%;
+  font-size: 14px;
+  border-radius: 0;
+  border-bottom: 3px solid transparent;
+  padding-top: 4px;
+  color: var(--soft);
+}
+nav button.on {
+  border-color: var(--ink);
+  color: var(--ink);
+  font-weight: 600;
+}
+nav button:enabled:hover {
+  background: transparent;
+}
+section {
+  padding: 10px;
+  overflow: auto;
+}
+section label {
+  display: block;
+  font-size: 12px;
+  color: var(--soft);
+  margin: 22px 9px 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+section button {
+  width: 100%;
+  height: 31px;
+}
+section div button,
+#tree button {
+  display: block;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.active {
+  background: var(--hot);
+  font-weight: 600;
+}
+main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  position: relative;
+}
+#find {
+  z-index: 50;
+  right: 20px;
+  top: 3px;
+  font-size: 12px;
+  gap: 3px;
+}
+#find button {
+  height: 25px;
+  padding: 0 5px;
+}
+#find input {
+  width: 170px;
+  outline: none;
+  background: var(--paper);
+  border: none;
+  padding-left: 6px;
+}
+#find span {
+  color: var(--soft);
+  margin-right: 6px;
+}
+::highlight(match) {
+  background: #ffd67a;
+  color: #242528;
+}

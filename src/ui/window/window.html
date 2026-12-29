@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; frame-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Vellnib</title>
+    <link rel="stylesheet" href="/v/dist/index.css" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/workspace.css" />
+    <link rel="stylesheet" href="/release.css" />
+    <link rel="stylesheet" href="/v/dist/js/katex/katex.min.css" />
+    <style>
+      @media screen {
+        body{margin:0;overflow:hidden;display:block}
+        #pages{position:fixed;inset:0;isolation:isolate}
+        #pages>iframe{position:absolute;inset:0;border:0;width:100%;height:100%;visibility:hidden;pointer-events:none}
+        #pages>iframe.front{visibility:visible;pointer-events:auto;z-index:1}
+      }
+    </style>
+  </head>
+  <body>
+    <main id="pages"></main>
+    <article id="print" class="vditor-reset"></article>
+    <script src="/window.js"></script>
+  </body>
+</html>

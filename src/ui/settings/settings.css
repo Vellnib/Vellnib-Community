@@ -1,0 +1,141 @@
+@media screen {
+  #prefs {
+    width: min(726px, 94vw);
+    max-height: 94vh;
+    overflow: hidden;
+    box-shadow: 0 20px 64px #0b26232b;
+    border-radius: 15px;
+  }
+  #prefs form {
+    display: flex;
+    flex-direction: column;
+    max-height: calc(94vh - 2px);
+  }
+  dialog .caption {
+    border-radius: 0;
+  }
+  #prefs .caption {
+    height: 54px;
+    flex: none;
+    padding: 0 14px 0 19px;
+    gap: 10px;
+    font-size: 15px;
+  }
+  #prefs .caption img {
+    width: 24px;
+    height: 24px;
+  }
+  #prefs .caption button {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    justify-content: center;
+    color: var(--soft);
+  }
+  #prefs .panes {
+    height: min(468px, calc(94vh - 118px));
+    min-height: 0;
+  }
+  #prefs .tabs {
+    width: 154px;
+    padding: 16px 10px;
+    overflow: auto;
+  }
+  #prefs .tabs button {
+    gap: 10px;
+    height: 37px;
+    margin-bottom: 5px;
+    white-space: nowrap;
+  }
+  #prefs .tabs .active {
+    font-weight: 600;
+    background: var(--wash);
+  }
+  #prefs .pages {
+    min-width: 0;
+    padding: 21px 22px 17px 24px;
+    scrollbar-gutter: stable;
+    overscroll-behavior: contain;
+  }
+  #prefs .pages h3 {
+    margin: 0 0 12px;
+    font-size: 16px;
+    line-height: 1.45;
+  }
+  #prefs .pages label {
+    min-height: 44px;
+  }
+  #prefs .pages :is(select, input:not([type='checkbox'], [type='radio'], [type='color']), textarea) {
+    border-radius: 7px;
+    padding: 6px 10px;
+  }
+  #prefs .pages :is(select, input:not([type='checkbox'], [type='radio'], [type='color'])) {
+    height: 32px;
+  }
+  #prefs .pages :is(input, select, textarea):focus {
+    border-color: var(--accent);
+    outline: none;
+    box-shadow: 0 0 0 2px var(--wash);
+  }
+  #prefs .bottom {
+    height: 60px;
+    flex: none;
+    padding: 0 18px;
+    gap: 9px;
+    align-items: center;
+    background: var(--paper);
+  }
+  #prefs .bottom button {
+    font-weight: 500;
+    white-space: nowrap;
+    border-radius: 8px;
+    padding: 0 18px;
+    min-width: 74px;
+    height: 34px;
+    justify-content: center;
+    gap: 7px;
+    line-height: 1;
+  }
+  #prefs #defaults {
+    padding: 0 12px;
+    border: 1px solid var(--line);
+    color: var(--ink);
+    background: transparent;
+  }
+  #prefs #defaults:hover {
+    background: var(--hot);
+    border-color: var(--hot);
+    color: var(--accent);
+  }
+  #prefs #defaults svg {
+    width: 15px;
+    height: 15px;
+  }
+  #prefs .bottom button[value='ok'] {
+    font-weight: 600;
+    border-color: transparent;
+  }
+  #prefs .bottom button[value='ok']:hover {
+    background: color-mix(in srgb, var(--accent) 89%, var(--ink));
+    color: var(--paper);
+  }
+  #prefsFeedback {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 8px;
+    color: var(--accent);
+    background: var(--wash);
+    padding: 8px 18px;
+    font-size: 12px;
+    border-top: 1px solid var(--line);
+  }
+  #prefsFeedback.error {
+    color: var(--ink);
+    background: color-mix(in srgb, #d38327 16%, var(--paper));
+  }
+  #undoDefaults {
+    padding: 3px 7px;
+    font-weight: 600;
+  }
+}

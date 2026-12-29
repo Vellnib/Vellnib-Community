@@ -1,0 +1,51 @@
+<div id="images" hidden>
+  <h3>图片保存位置</h3>
+  <p>用于插入、粘贴和拖入的新图片。原图和已有链接保持不变。</p>
+  <div class="locations" role="radiogroup" aria-label="图片保存方式">
+    <div class="location">
+      <label
+        ><input type="radio" name="imageMode" value="folder" />
+        <span><strong>文档旁的子文件夹</strong><small>同目录的文档共用一个图片文件夹</small></span></label
+      >
+      <input
+        id="imageSubdir"
+        aria-label="子文件夹名称"
+        maxlength="80"
+        autocomplete="off"
+        spellcheck="false"
+        placeholder="assets"
+      />
+    </div>
+    <div class="location">
+      <label
+        ><input type="radio" name="imageMode" value="sidecar" />
+        <span
+          ><strong>每篇文档单独存放</strong><small>例如「周报.md」的图片存入「周报.assets」</small></span
+        ></label
+      >
+    </div>
+    <div class="location">
+      <label
+        ><input type="radio" name="imageMode" value="beside" />
+        <span><strong>与文档放在一起</strong><small>直接保存到 Markdown 文件所在目录</small></span></label
+      >
+    </div>
+    <div class="location">
+      <label
+        ><input type="radio" name="imageMode" value="library" />
+        <span><strong>固定图片库</strong><small>所有文档使用同一个本机文件夹</small></span></label
+      >
+      <button type="button" id="imageBrowse"><i data-lucide="folder-open"></i>选择文件夹</button>
+    </div>
+  </div>
+  <div id="imageResult">
+    <div>
+      <span id="imagePrefix">保存到</span
+      ><button id="imageOpen" type="button" title="在资源管理器中打开">
+        <i data-lucide="folder-open"></i>打开位置
+      </button>
+    </div>
+    <output id="imageDestination" aria-live="polite"></output>
+    <small id="imageHint"></small>
+  </div>
+</div>

@@ -1,0 +1,152 @@
+@media screen {
+  #toast {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: max-content;
+    max-width: min(680px, 90vw);
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+  #toast span {
+    min-width: 0;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  body:has(dialog[open]) #toast {
+    display: none;
+  }
+  #toast:has(button) span {
+    display: block;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  #toast {
+    padding: 8px 13px;
+    gap: 9px;
+    border-radius: 9px;
+    max-width: min(610px, calc(100vw - 36px));
+  }
+  #toast button {
+    pointer-events: auto;
+    color: #a2eee1;
+    white-space: nowrap;
+    border-radius: 5px;
+    padding: 3px 6px;
+    font-weight: 600;
+  }
+  #toast button:hover {
+    background: #ffffff18;
+    color: #fff;
+  }
+  #prefs .tabs .active:focus-visible {
+    outline-offset: 0;
+  }
+  #prefs .pages .location:focus-within {
+    border-color: var(--accent);
+  }
+  #prefs .location input[type='radio']:focus-visible {
+    outline: 1px solid var(--accent);
+    outline-offset: 3px;
+  }
+  #prefs .pages :is(input[type='checkbox'], input[type='radio']) {
+    cursor: pointer;
+  }
+  @media (max-height: 585px) {
+    #prefs .caption {
+      height: 45px;
+    }
+    #prefs .bottom {
+      height: 50px;
+    }
+    #prefs .panes {
+      height: calc(94vh - 97px);
+    }
+    #prefs .pages {
+      padding-block: 12px;
+    }
+    #prefs #images p {
+      margin-bottom: 8px;
+    }
+    #prefs .locations {
+      gap: 5px;
+    }
+    #prefs .location label {
+      padding-block: 5px;
+    }
+    #prefs #imageResult {
+      margin-top: 8px;
+      padding-block: 6px;
+    }
+  }
+  #prefs [aria-invalid='true'] {
+    border-color: #ca6637 !important;
+  }
+  #prefs .tabs,
+  #prefs .pages {
+    scrollbar-width: thin;
+  }
+  @media (max-width: 700px) {
+    #prefs .tabs {
+      width: 123px;
+      padding: 12px 6px;
+    }
+    #prefs .tabs button {
+      gap: 6px;
+      padding: 0 8px;
+    }
+    #prefs .pages {
+      padding: 16px 10px 14px 15px;
+    }
+    #prefs .location label {
+      gap: 7px;
+      padding: 8px 0 8px 9px;
+    }
+    #prefs .location #imageSubdir,
+    #imageBrowse {
+      width: 102px;
+    }
+    #prefs #imageBrowse svg {
+      display: none;
+    }
+    #prefs .bottom {
+      padding: 0 12px;
+    }
+  }
+  @media (max-width: 550px) {
+    #prefs .panes {
+      flex-direction: column;
+    }
+    #prefs .tabs {
+      display: flex;
+      width: 100%;
+      padding: 5px;
+      gap: 3px;
+      overflow-x: auto;
+      flex: none;
+      border: none;
+    }
+    #prefs .tabs button {
+      flex: 1;
+      justify-content: center;
+      margin: 0;
+      padding: 0 5px;
+      height: 30px;
+      font-size: 12px;
+    }
+    #prefs .tabs svg,
+    #imageBrowse svg {
+      display: none;
+    }
+    #prefs .bottom button {
+      padding: 0 10px;
+      min-width: 56px;
+    }
+    #prefs .pages input:not([type='checkbox'], [type='radio'], [type='color']),
+    #prefs .pages select {
+      max-width: 50%;
+    }
+  }
+}

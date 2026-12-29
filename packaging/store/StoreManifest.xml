@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+         xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+         xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+         IgnorableNamespaces="uap rescap">
+  <Identity Name="@PACKAGE@" Publisher="@PUBLISHER@" Version="@VERSION@.0" ProcessorArchitecture="x64"/>
+  <Properties>
+    <DisplayName>@NAME@</DisplayName>
+    <PublisherDisplayName>@DEVELOPER@</PublisherDisplayName>
+    <Logo>Assets\Ink50.png</Logo>
+  </Properties>
+  <Resources><Resource Language="zh-CN"/></Resources>
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0"/>
+  </Dependencies>
+  <Applications>
+    <Application Id="Vellnib" Executable="VellnibCommunity.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="@NAME@" Description="本地 Markdown 写作、版本恢复与文档导出" BackgroundColor="transparent" Square44x44Logo="Assets\Ink44.png" Square150x150Logo="Assets\Ink150.png">
+        <uap:DefaultTile Wide310x150Logo="Assets\Wide.png" Square310x310Logo="Assets\Ink310.png"/>
+      </uap:VisualElements>
+      <Extensions>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="markdown">
+            <uap:DisplayName>Markdown 文档</uap:DisplayName>
+            <uap:SupportedFileTypes><uap:FileType>.md</uap:FileType></uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+  <Capabilities><rescap:Capability Name="runFullTrust"/></Capabilities>
+</Package>

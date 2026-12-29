@@ -1,0 +1,45 @@
+footer {
+  height: 29px;
+  padding: 0 18px 1px 2px;
+  color: var(--soft);
+  gap: 2px;
+  font-size: 12px;
+}
+footer button {
+  height: 24px;
+  padding: 0 7px;
+  gap: 4px;
+}
+footer svg {
+  stroke-width: 1.5;
+}
+
+#status {
+  margin-left: 8px;
+}
+#count {
+  margin-left: auto;
+}
+#toast {
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 101;
+  background: #262d32;
+  color: white;
+  box-shadow: 0 3px 15px #0002;
+  border-radius: 5px;
+  padding: 9px 16px;
+  pointer-events: none;
+}
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-thumb {
+  background: #8885;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  border-radius: 8px;
+}

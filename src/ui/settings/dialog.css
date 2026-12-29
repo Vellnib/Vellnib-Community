@@ -1,0 +1,110 @@
+#prefs {
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: var(--paper);
+  border-radius: 12px;
+  box-shadow: 0 14px 48px #0002;
+  padding: 0;
+  width: min(630px, 93vw);
+  max-height: 95vh;
+}
+#prefs :focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 1px;
+}
+#prefs::backdrop {
+  background: #1f2c3530;
+}
+.caption {
+  height: 54px;
+  padding: 0 14px 0 20px;
+  border-bottom: 1px solid var(--line);
+  font-weight: 600;
+  font-size: 15px;
+  gap: 10px;
+}
+.caption button {
+  margin-left: auto;
+  height: 31px;
+}
+.panes {
+  align-items: stretch;
+  height: min(390px, calc(93vh - 120px));
+}
+.tabs {
+  width: 152px;
+  padding: 18px 11px;
+  background: var(--rail);
+  border-right: 1px solid var(--line);
+  flex: none;
+}
+.tabs button {
+  height: 35px;
+  width: 100%;
+  margin-bottom: 6px;
+  padding: 0 13px;
+}
+.tabs .active {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.pages {
+  flex: 1;
+  padding: 18px 24px;
+  overflow: auto;
+}
+.pages h3 {
+  font-size: 16px;
+  margin: 2px 0 12px;
+}
+.pages label {
+  min-height: 46px;
+  gap: 8px;
+  justify-content: space-between;
+}
+.pages input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+}
+.pages input[type='color'] {
+  padding: 1px;
+}
+.pages input:not([type='checkbox'], [type='color']),
+.pages select {
+  width: 165px;
+}
+.pages textarea {
+  width: 100%;
+  resize: vertical;
+  height: 90px;
+  font:
+    13px/1.65 Consolas,
+    monospace;
+}
+.pages p {
+  font-size: 12px;
+  color: var(--soft);
+  margin: 2px 0 16px;
+  line-height: 1.7;
+}
+.bottom {
+  height: 58px;
+  border-top: 1px solid var(--line);
+  padding: 0 20px;
+  gap: 10px;
+}
+.bottom button {
+  padding: 6px 18px;
+  border: 1px solid var(--line);
+}
+.bottom button:last-child {
+  background: var(--accent);
+  color: var(--paper);
+}
+.bottom button:first-child {
+  margin-right: auto;
+  border: 1px solid transparent;
+  color: var(--soft);
+  padding-inline: 12px;
+}

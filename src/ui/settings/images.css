@@ -1,0 +1,132 @@
+@media screen {
+  #prefs .pages #images h3 {
+    margin-bottom: 4px;
+  }
+  #prefs #images p {
+    margin: 0 0 12px;
+    line-height: 1.6;
+  }
+  .locations {
+    display: grid;
+    gap: 7px;
+  }
+  #prefs .location {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 0 11px 0 0;
+  }
+  #prefs .location:has(:checked) {
+    background: color-mix(in srgb, var(--accent) 5%, var(--paper));
+    border-color: color-mix(in srgb, var(--accent) 67%, var(--paper));
+  }
+  #prefs .location:hover {
+    border-color: var(--accent);
+  }
+  #prefs .location label {
+    flex: 1;
+    justify-content: flex-start;
+    gap: 11px;
+    padding: 9px 0 9px 13px;
+    cursor: pointer;
+    min-width: 0;
+  }
+  #prefs .location input[type='radio'] {
+    margin: 0;
+    accent-color: var(--accent);
+    width: 15px;
+    height: 15px;
+    flex: none;
+  }
+  #prefs .location strong {
+    display: block;
+    font-size: 13px;
+    line-height: 1.4;
+    font-weight: 600;
+  }
+  #prefs .location:has(:checked) strong {
+    color: var(--accent);
+  }
+  #prefs #images small {
+    display: block;
+    font-size: 12px;
+    color: var(--soft);
+    margin-top: 3px;
+    line-height: 1.45;
+  }
+  #prefs .location #imageSubdir,
+  #imageBrowse {
+    width: 122px;
+    min-width: 0;
+    max-width: 40%;
+    height: 31px;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    font-size: 12px;
+    justify-content: center;
+  }
+  #prefs .location #imageSubdir:focus {
+    border-color: var(--accent);
+  }
+  #imageBrowse:hover {
+    color: var(--accent);
+    background: var(--wash);
+  }
+  #imageResult {
+    margin-top: 13px;
+    padding: 10px 13px 12px 13px;
+    background: var(--rail);
+    border-radius: 10px;
+  }
+  #imageResult > div {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    color: var(--soft);
+    min-height: 23px;
+    justify-content: space-between;
+  }
+  #imageOpen {
+    font-size: 12px;
+    color: var(--accent);
+    padding: 3px 5px;
+    gap: 5px;
+  }
+  #imageOpen svg {
+    height: 14px;
+    width: 14px;
+  }
+  #imageDestination {
+    display: block;
+    overflow-wrap: anywhere;
+    user-select: text;
+    line-height: 1.65;
+    margin: 3px 0;
+    font-size: 13px;
+  }
+  #prefs #keyList label {
+    min-height: 35px;
+  }
+  #prefs .pages #keyList input {
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    height: 28px;
+    padding-block: 4px;
+  }
+  #prefs #keys p {
+    margin: 8px 0 0;
+  }
+  #prefs #imageBrowse {
+    white-space: nowrap;
+    padding: 0 8px;
+    gap: 6px;
+  }
+  #prefs #imageOpen {
+    white-space: nowrap;
+  }
+  #prefs #images output {
+    min-width: 0;
+  }
+}

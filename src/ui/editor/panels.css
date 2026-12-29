@@ -1,0 +1,148 @@
+@media screen {
+  #edit .vditor-wysiwyg > .vditor-panel {
+    background: var(--paper);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    box-shadow: 0 3px 14px #102c2321;
+    padding: 3px;
+    max-width: calc(100% - 10px);
+  }
+  #edit .vditor-panel button.vditor-icon {
+    color: var(--soft);
+    width: 25px;
+    height: 25px;
+    padding: 4px;
+    margin: 0;
+    border-radius: 5px;
+    vertical-align: middle;
+  }
+  #edit .vditor-panel button.vditor-icon svg {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+    display: block;
+  }
+  #edit .vditor-panel button:is(:hover, .vditor-icon--current) {
+    background: var(--wash);
+    color: var(--accent);
+  }
+  #edit .vditor-panel button[data-type^='delete']:hover,
+  #edit .vditor-panel button[data-type='remove']:hover {
+    color: #c74e3f;
+    background: #e162521a;
+  }
+  #edit .vditor-panel .vditor-input {
+    color: var(--ink);
+    background: var(--rail);
+    border-radius: 4px;
+  }
+  #edit .vditor-reset :is(th, td)[align='center'] {
+    text-align: center;
+  }
+  #edit .vditor-reset :is(th, td)[align='right'] {
+    text-align: right;
+  }
+  #edit .vditor-reset .language-mermaid svg foreignObject p {
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.5 !important;
+  }
+  #edit .vditor-reset .language-mermaid svg {
+    overflow: visible;
+  }
+  #edit .vditor-reset .language-mermaid {
+    white-space: normal;
+    line-height: 1.5;
+  }
+  #recent button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 7px;
+  }
+  #recent button svg {
+    color: var(--soft);
+    width: 14px;
+    height: 14px;
+  }
+  #recent button.active svg {
+    color: var(--accent);
+  }
+  #edit .vditor-wysiwyg div.vditor-wysiwyg__block::before {
+    display: none;
+  }
+  #edit .vditor-reset table {
+    margin-top: max(45px, 2.4em) !important;
+  }
+  #edit .vditor-wysiwyg > .vditor-panel[data-kind='table'] {
+    transform: translateY(-16px);
+    white-space: nowrap;
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+  #edit .vditor-wysiwyg > .vditor-panel[data-kind='table'] button {
+    display: inline-grid;
+    place-items: center;
+  }
+  #edit .vditor-wysiwyg > .vditor-panel[data-kind='table'] .vditor-input {
+    width: 36px !important;
+  }
+  #edit .vditor-wysiwyg > .vditor-panel[data-kind='table'] .vditor-input::-webkit-inner-spin-button {
+    display: none;
+  }
+  #edit .vditor-reset .language-mermaid .node .label-container {
+    fill: var(--wash);
+    stroke: var(--accent);
+  }
+  #edit .vditor-reset .language-mermaid .node text,
+  #edit .vditor-reset .language-mermaid .node tspan {
+    fill: var(--ink) !important;
+  }
+  #edit .vditor-reset .language-mermaid .flowchart-link {
+    stroke: var(--soft) !important;
+  }
+  #edit .vditor-reset .language-mermaid marker path {
+    fill: var(--soft) !important;
+    stroke: var(--soft) !important;
+  }
+  .collapsed #signature {
+    width: auto;
+  }
+  #handle:hover,
+  #handle:active {
+    background: var(--accent);
+    opacity: 0.35;
+    border-radius: 4px;
+  }
+  @container (max-width:440px) {
+    #edit .vditor-wysiwyg > .vditor-panel[data-kind='table'] {
+      left: 4px !important;
+      max-width: calc(100% - 8px);
+    }
+    #edit .vditor-wysiwyg > .vditor-panel[data-kind='table'] button {
+      width: 22px;
+      padding: 3px;
+    }
+    #docLine {
+      gap: 2px;
+      padding-inline: 6px;
+    }
+    #find,
+    #replace {
+      max-width: calc(100% - 10px);
+      right: 5px;
+    }
+    #find input,
+    #replace input {
+      min-width: 0;
+    }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .noteTab {
+      transition:
+        background-color 0.12s,
+        color 0.12s;
+    }
+  }
+}
