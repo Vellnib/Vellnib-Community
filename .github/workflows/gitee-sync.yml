@@ -1,0 +1,46 @@
+name: Sync Community to Gitee
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  release:
+    types: [published, released, edited]
+  workflow_dispatch:
+    inputs:
+      verify_only:
+        description: Compare refs and check all installers without publishing
+        type: boolean
+        default: false
+  schedule:
+    # Retry releases whose assets were added after publication.
+    - cron: '23 */6 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vellnib-community-gitee
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    if: github.repository == 'Vellnib/Vellnib-Community' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Fetch the public community branch and version tags
+        run: |
+          git init -q --initial-branch=staging
+          git remote add origin https://github.com/Vellnib/Vellnib-Community.git
+          git fetch --no-tags origin refs/heads/main:refs/heads/main 'refs/tags/v*:refs/tags/v*'
+          git checkout -q --detach refs/heads/main
+      - name: Test release selection and overwrite protection
+        run: python3 -IB .github/scripts/test_mirror.py
+      - name: Mirror Git refs and Windows installers
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITEE_OWNER: ${{ vars.GITEE_OWNER }}
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          VERIFY_ONLY: ${{ inputs.verify_only || false }}
+        run: python3 -I .github/scripts/mirror.py

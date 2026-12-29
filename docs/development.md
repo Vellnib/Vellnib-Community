@@ -73,3 +73,13 @@ npm.cmd run build:pilot
 Windows 安装包将主程序直接放在安装目录，使用单独的程序名、注册标识和快捷方式。安装程序只把 Vellnib Community 添加为可选的 Markdown 打开方式。卸载时保留应用数据。建议在独立测试用户下验证安装及卸载流程。
 
 社区版不请求版本清单，也不下载或执行软件补丁。仓库中的源码按 [MPL-2.0](../LICENSE) 发布。若对外分发编译产物，请向接收者说明如何取得对应源代码并一同提供第三方许可。
+
+## 同步到 Gitee
+
+GitHub 是社区版的发布源。工作流 `Sync Community to Gitee` 在更新 `main`、推送版本标签、发布或编辑正式版时执行，每六小时补查一次。同步限于公开社区仓库、`main`、`v主版本.次版本.修订号` 标签和对应的 Windows x64 安装包。其他分支、预发布版和草稿不会随此流程发布。
+
+1. 在社区仓库的 GitHub Actions 配置中，将 Gitee 仓库所有者设为变量 `GITEE_OWNER`，将有仓库写权限的专用令牌设为密钥 `GITEE_TOKEN`。不要将令牌放在变量、脚本或远端地址里。缺少令牌时只读检查。
+2. 在 GitHub 创建正式发行版，附上 `Vellnib-Community-版本号-Setup-x64.exe`。流程从公开发行页下载并核对 GitHub 提供的 SHA-256，再发布到 Gitee 同名标签。发布后会重新下载 Gitee 附件核验。如果只同步了标签，可以等下次补查或手动运行。
+3. 进入 Actions 中的该工作流，选择 Run workflow 可以重试。勾选 `verify_only` 仅比较分支、标签和附件。分支分叉、标签指向不同或同名文件校验失败时，请人工核查。流程不强推、不删除远端版本、不覆盖已有附件。
+
+离线测试使用 `python -IB .github/scripts/test_mirror.py`。此流程只负责仓库与发行版，不改变客户端的更新方式。
