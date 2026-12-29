@@ -2,7 +2,7 @@
 
 **Windows 桌面 Markdown 编辑器** · 1.2.0 正式版 · 社区版 · x64
 
-[**下载 Windows x64 安装包（2.82 MiB）**](https://github.com/wangjunliang3/Vellnib-Community/releases/download/v1.2.0/Vellnib-Community-1.2.0-Setup-x64.exe) · [版本说明与 SHA-256 校验值](https://github.com/wangjunliang3/Vellnib-Community/releases/tag/v1.2.0)
+[**下载 Windows x64 安装包（2.82 MiB）**](https://github.com/Vellnib/Vellnib-Community/releases/download/v1.2.0/Vellnib-Community-1.2.0-Setup-x64.exe) · [版本说明与 SHA-256 校验值](https://github.com/Vellnib/Vellnib-Community/releases/tag/v1.2.0)
 
 Vellnib 直接打开电脑里的 `.md` 和 `.txt` 文件。你可以像写普通文档一样编辑正文，也可以随时切到 Markdown 源码。多份笔记在同一个窗口里分标签打开，每个标签保留自己的阅读位置和编辑模式。
 
@@ -81,7 +81,7 @@ npm.cmd run build
 
 ## 许可与分发
 
-社区版使用独立的用户数据目录，可直接打开普通 Markdown 文档。程序不含内置更新服务，请从 [Releases](https://github.com/wangjunliang3/Vellnib-Community/releases) 手动下载新版本。
+社区版使用独立的用户数据目录，可直接打开普通 Markdown 文档。程序不含内置更新服务，请从 [Releases](https://github.com/Vellnib/Vellnib-Community/releases) 手动下载新版本。
 
 项目原创源码采用 [Mozilla Public License 2.0](LICENSE)。第三方组件和字体沿用各自许可，详见[第三方声明](THIRD_PARTY.md)。
 
