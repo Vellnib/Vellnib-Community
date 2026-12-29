@@ -2,13 +2,22 @@
 
 **Windows 桌面 Markdown 编辑器** · 1.2.0 正式版 · 社区版 · x64
 
+[**下载 Windows x64 安装包（2.82 MiB）**](https://github.com/wangjunliang3/Vellnib-Community/releases/download/v1.2.0/Vellnib-Community-1.2.0-Setup-x64.exe) · [版本说明与 SHA-256 校验值](https://github.com/wangjunliang3/Vellnib-Community/releases/tag/v1.2.0)
+
 Vellnib 直接打开电脑里的 `.md` 和 `.txt` 文件。你可以像写普通文档一样编辑正文，也可以随时切到 Markdown 源码。多份笔记在同一个窗口里分标签打开，每个标签保留自己的阅读位置和编辑模式。
 
 ![Vellnib 排版视图，左侧是章节大纲，右侧是骑行计划的路线图和表格](docs/screenshots/editor.png)
 
 ## 第一次使用
 
-本仓库提供源代码。在 Windows x64 上准备 Node.js 22、.NET Framework 4.8 和 WebView2，进入项目根目录后运行以下命令。首次构建需要联网获取依赖。
+双击安装包，按向导完成安装。程序会为当前用户创建快捷方式，保留已有的 `.md` 默认打开方式。运行需要 .NET Framework 4.8 和 Microsoft Edge WebView2，如缺少组件，请按安装提示从微软官网下载。
+
+安装包尚未进行代码签名，Windows 可能显示“未知发布者”。请核对上方版本说明中的文件名和 SHA-256 校验值。
+
+<details>
+<summary>从源码构建（可选）</summary>
+
+在 Windows x64 上准备 Node.js 22、.NET Framework 4.8 和 WebView2，进入项目根目录后运行以下命令。首次构建需要联网获取依赖。
 
 ```powershell
 npm.cmd ci --ignore-scripts
@@ -18,6 +27,8 @@ npm.cmd run build
 ```
 
 如需生成安装包或运行测试，请参阅[构建说明](docs/development.md#构建)。
+
+</details>
 
 1. **新建或打开。** 在起始页选择「空白文档」，或从日常随笔、会议纪要、任务清单开始。已有笔记可按 `Ctrl+O` 多选，或直接把文件拖进窗口。
 2. **给正文分段。** 选中一行，按 `Ctrl+1` 设为一级标题，按 `Ctrl+2` 设为二级标题。左侧切到「大纲」，点击标题就能跳到相应段落。
@@ -70,7 +81,7 @@ npm.cmd run build
 
 ## 许可与分发
 
-程序使用独立的用户数据目录，普通 Markdown 文档可直接打开。需要新版本时，请从本仓库选择相应版本的源码并重新构建。
+社区版使用独立的用户数据目录，可直接打开普通 Markdown 文档。程序不含内置更新服务，请从 [Releases](https://github.com/wangjunliang3/Vellnib-Community/releases) 手动下载新版本。
 
 项目原创源码采用 [Mozilla Public License 2.0](LICENSE)。第三方组件和字体沿用各自许可，详见[第三方声明](THIRD_PARTY.md)。
 
